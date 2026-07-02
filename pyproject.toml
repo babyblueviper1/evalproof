@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalproof"
+version = "0.1.0"
+description = "Tamper-evident, independently recomputable receipts for AI outputs and eval runs."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+keywords = ["verifiable", "eval", "integrity", "receipts", "tamper-evident", "ai", "agents", "reproducible"]
+authors = [{ name = "Markovian Protocol" }]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://markovianprotocol.com"
+Source = "https://github.com/MarkovianProtocol/evalproof"
+
+[tool.setuptools]
+packages = ["evalproof"]
