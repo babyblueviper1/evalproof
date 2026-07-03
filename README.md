@@ -13,7 +13,8 @@ anyone rebuilds the hash from the output and checks it, with no trust in the sig
 ## Install
 
 ```bash
-pip install evalproof
+pip install git+https://github.com/MarkovianProtocol/evalproof
+# PyPI release coming soon: pip install evalproof
 ```
 
 ## 30-second quickstart
