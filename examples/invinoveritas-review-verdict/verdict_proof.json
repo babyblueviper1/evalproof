@@ -1,11 +1,11 @@
 {
   "schema": "invinoveritas.verdict_proof.v1",
   "platform": "invinoveritas",
-  "artifact_hash": "c3f3c3e9e4c6c5c24476303b56b714500b3253a989eb96bba0694e0a2fb473b1",
+  "artifact_hash": "d974c1c62f9ea5892521e5d7d1f64f969c9b22c1a538b6e52ebce0bb3e0d8052",
   "artifact_type": "trade",
   "verdict": "reject",
   "confidence": 0.95,
-  "summary_hash": "5fd4bf7af65fdaff9311058a1fc08d8b43b73690190ba89f748864d0d17fc17c",
+  "summary_hash": "018455cd697beba35fd2f97d91df90eaca48a604435ee7db8e600940efa485da",
   "verified_at": 1783041752,
   "policy_version": "invinoveritas.review.v4",
   "source_class": "agent_reported",
@@ -17,11 +17,8 @@
     "source_class",
     "vantage_limitation"
   ],
-  "verify_url": "https://api.babyblueviper.com/verify-proof",
-  "verifier_pubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
-  "key_id": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
-  "verifier_keys": "https://api.babyblueviper.com/.well-known/verifier-keys.json",
-  "conformance_suite": "https://github.com/babyblueviper1/preaction-governance-conformance",
+  "verifier_pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+  "key_id": "0000000000000000000000000000000000000000000000000000000000000000",
   "vantage_limitation": "source_class=agent_reported: nothing external confirms this /review call happened, or could not be bypassed, before the action it governs. Recomputability makes this record internally consistent (an occurrence claim) -- it is not an absence/completeness claim, which needs a vantage the acting agent doesn't control. Sufficient as standalone evidence for a reversible action; for an irreversible or privileged action, treat this proof as advisory input, not standalone authorization, until paired with an independent mediation-point integration.",
-  "decision_ref": "sha256:0a5e03bf56b1889dd4352fabfa4be7367b9624d5be87f3c014f72b1ca452bf57"
+  "decision_ref": "sha256:17adba2afb9a203f511bbb518b0dd5b2ce1abef69942746e30f2f05b29c6bd01"
 }

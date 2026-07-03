@@ -1,17 +1,15 @@
 #!/usr/bin/env python3
-"""demo.py — a real, third-party verdict proof composed through evalproof, end to end.
+"""demo.py — a third-party verdict proof composed through evalproof, end to end.
 
-`verdict_proof.json` is a genuine invinoveritas /review verdict proof, captured live
-(2026-07-03) from a real API call -- not synthetic test data. invinoveritas is an
+`verdict_proof.json` is a synthetic proof in the shape a real invinoveritas /review verdict
+proof takes -- same schema, same fields, no live API pointers. invinoveritas is an
 independent pre-action verification service: `/review` returns approve/approve_with_concerns/
-reject on a proposed agent action, plus this proof, so any third party can confirm the
-verdict wasn't altered without trusting invinoveritas's own API
-(https://api.babyblueviper.com/verify-proof does the same check server-side; this shows
-it working through evalproof's own primitives instead).
+reject on a proposed agent action, plus a signed proof, so any third party can confirm the
+verdict wasn't altered without trusting invinoveritas's own API.
 
 This demonstrates the exact composition claim from evalproof's README ("wraps any model or
-agent output"): a real third-party verdict proof needs no adapter, no special-casing --
-it's just another attestable output.
+agent output"): a third-party verdict proof needs no adapter, no special-casing -- it's
+just another attestable output.
 
 Run: python3 demo.py
 """
@@ -29,7 +27,7 @@ def main() -> None:
     verdict_proof = json.loads((HERE / "verdict_proof.json").read_text())
 
     print("=" * 78)
-    print("A real invinoveritas /review verdict proof, composed through evalproof")
+    print("An invinoveritas /review verdict proof, composed through evalproof")
     print("=" * 78)
     print(f"\nverdict: {verdict_proof['verdict']}  (confidence {verdict_proof['confidence']})")
     print(f"decision_ref: {verdict_proof['decision_ref']}")
@@ -56,7 +54,7 @@ def main() -> None:
     print(f"head: {log.head}")
 
     print("\n" + "-" * 78)
-    print("PASS -- a real, independently-issued verdict proof composes through")
+    print("PASS -- an independently-issued verdict proof composes through")
     print("        attest/verify/Ledger with zero adapter code.")
 
 
